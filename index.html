@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Happy Birthday to Anamika</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- control buttons -->
+  <div class="controls">
+    <button onclick="previous()" class="previous">&lt;</button>
+    <button onclick="next()" class="next">&gt;</button>
+  </div>
+  
+  <div class="container">
+    <img class="rabbit" src="assets/rabbit/idle.gif" />
+    <div class="grass">
+      <div class="grass_bg">
+      </div>
+      <div class="roses"></div>
+      <img src="assets/hanging_label.png" class="label" />
+      <img src="/assets/gift_box_closed.png" class="gift" onclick="surprise2()">
+      <div class="tv_container" onclick="open_video()">
+        <img src="assets/tv.png" />
+      </div>
+      <img src="assets/cake.png" class="cake" onclick="surprise()" id="cake" />
+      <canvas id="particles"></canvas>
+      <div class="tryagain">
+        <h2>Try Again</h2>
+        <button class="again" onclick="again()">
+          <img src="/assets/arrow.png" />
+        </button>
+      </div>
+    </div>
+    
+    
+  </div>
+  
+  
+  <!-- overlay -->
+  <div class="overlay hide" onclick="close_all()">
+    <!-- suprise popup when gift box clicked -->
+    <div class="gpopup hide">
+      <h2>Happpy Birthday to Anamika</h2>
+      <p>Wishing you a very Happy Birthday, Anamika! May this special day bring endless happiness, beautiful memories, and countless reasons to smile. Today is all about celebrating you, your wonderful personality, your beautiful heart, and the happiness you bring into the lives of the people around you. May every moment of your life be filled with peace, success, laughter, and exciting new adventures. I hope all your dreams slowly turn into reality and every new chapter brings something even more beautiful than the last. Never stop believing in yourself, never let difficult days take away your beautiful smile, and always remember how special and precious you are. May you receive all the kindness, respect, and happiness that you truly deserve. Keep shining in your own unique way, creating unforgettable memories, and making every day meaningful. May this birthday mark the beginning of an amazing year filled with wonderful surprises, new opportunities, good health, and endless blessings. Enjoy every second of your special day, make beautiful memories, laugh a little louder, smile a little brighter, and celebrate yourself because today is your day. Once again, Happy Birthday, Anamika! May your happiness have no limits and your future be as beautiful as your dreams! </p>
+    </div>
+    
+    <!-- video player -->
+    <video src="assets/video.mp4" controls class="video hide"></video>
+  </div>
+  <script src="main.js" type="text/javascript" charset="utf-8"></script>
+</body>
+
+</html>
